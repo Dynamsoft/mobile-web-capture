@@ -97,7 +97,7 @@ app.post("/upload", function (req, res) {
 				return res.status(500).send("Error processing the file upload.");
 			}
 
-			const uploadedFile = files.uploadFile[0]; // Ensure the file field name matches the form
+			const uploadedFile = files.uploadFile?.[0]; // Ensure the file field name matches the form
 			if (!uploadedFile) {
 				return res.status(400).send("No file uploaded.");
 			}
