@@ -181,7 +181,7 @@ const mobileWebCapture = new Dynamsoft.MobileWebCapture({
 });
 ```
 
-API Reference: [`MobileWebCapture()`](https://www.dynamsoft.com/mobile-document-scanner/docs/web/code-gallery/mobile-web-capture/api.html#mobilewebcapture)
+API Reference: [`MobileWebCapture()`](https://www.dynamsoft.com/mobile-document-scanner/docs/web/code-gallery/mobile-web-capture/api/classes/MobileWebCapture.html#constructor)
 
 This step creates the **MWC** UI, which, when launched, occupies the entire visible area of the browser window by default. If needed, you can specify a container to restrict the UI's size. For more details, refer to [Specify the UI Container](https://www.dynamsoft.com/mobile-document-scanner/docs/web/code-gallery/mobile-web-capture/customization-guide.html#specify-the-ui-container).
 
@@ -195,7 +195,7 @@ const fileName = `New_Document_${Date.now().toString().slice(-5)}`; // Generates
 await mobileWebCapture.launch(fileName);
 ```
 
-API Reference: [`launch()`](https://www.dynamsoft.com/mobile-web-capture/docs/api/mobile-web-capture.html#launch)
+API Reference: [`launch()`](https://www.dynamsoft.com/mobile-document-scanner/docs/web/code-gallery/mobile-web-capture/api/classes/MobileWebCapture.html#launch)
 
 This step launches the UI, starting in **`DocumentView`**, where the user can begin building a document in two ways:
 
