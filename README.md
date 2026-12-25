@@ -96,7 +96,7 @@ To use the precompiled script, simply include the following URL in a `<script>` 
 Below is the complete Hello World sample page that uses this precompiled script from a CDN.
 
 > [!NOTE]
-> This code is identical to the [`/samples/hello-world.html`](https://github.com/Dynamsoft/mobile-web-capture/blob/main/samples/hello-world.html) file mentioned in the [Build from Source](#option-1-build-from-source) section, except for the script source.
+> This code is the same as the [`/samples/hello-world.html`](https://github.com/Dynamsoft/mobile-web-capture/blob/main/samples/hello-world.html) file mentioned in the [Build from Source](#option-1-build-from-source) section, except for the script source and the start view. That file sets `showLibraryView: true` and calls `launch()` without a document name, so it starts in the `LibraryView`.
 
 > [!WARNING]
 > **Don't forget** to replace `"YOUR_LICENSE_KEY_HERE"` with your actual license key.
